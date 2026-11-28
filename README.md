@@ -48,14 +48,3 @@ I'm a Chemical Engineering student at the University of Toronto pursuing a minor
   <img src="https://img.shields.io/badge/Aspen%20Plus-0072C6?style=flat-square" />
   <img src="https://img.shields.io/badge/Bayesian%20Optimization-8A2BE2?style=flat-square" />
 </p>
-
-### GitHub Metrics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vancityaziz&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vancityaziz&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vancityaziz&theme=tokyonight&hide_border=true" />
-</p>
