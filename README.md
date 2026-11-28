@@ -29,8 +29,8 @@ I'm a Chemical Engineering student at the University of Toronto pursuing a minor
 | Organization | Role | Focus |
 |---|---|---|
 | [Occidental Petroleum (Oxy)](https://www.oxy.com/) · [Carbon Engineering](https://carbonengineering.com/) | Process Systems Engineer Co-op | Automation and modeling of direct air capture systems |
-| [Acceleration Consortium](https://acceleration.utoronto.ca/) | Researcher | Self-driving lab for optimizing polymer films |
-| [Chemical Cognition Lab, UofT](https://chemcognition.org/) | Researcher | Deep learning frameworks for predicting enzyme kinetics |
+| [Acceleration Consortium](https://acceleration.utoronto.ca/) | Undergrad Research Assistant | Self-driving lab for optimizing polymer films |
+| [Chemical Cognition Lab, UofT](https://chemcognition.org/) | Undergrad Research Assistant | Deep learning frameworks for predicting enzyme kinetics |
 
 ### Tech Stack
 
