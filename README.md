@@ -1,5 +1,5 @@
 <h1 align="center">Abdul Aziz</h1>
-<p align="center"><sub>عبد العزيز · আব্দুল আজিজ</sub></p>
+<h3 align="center"><sub>عبد العزيز · আব্দুল আজিজ></h3>
 
 <p align="center">Chemical Engineering, University of Toronto · Minor in Artificial Intelligence Engineering<br/>Machine learning for chemistry, autonomous experimentation, and process systems</p>
 
