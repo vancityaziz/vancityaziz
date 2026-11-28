@@ -1,7 +1,6 @@
 <h1 align="center">Abdul Aziz</h1>
-<h2 align="center"> عبد العزيز · আব্দুল আজিজ></h2>
 
-<p align="center">Chemical Engineering, University of Toronto · Minor in Artificial Intelligence Engineering<br/>Machine learning for chemistry, autonomous experimentation, and process systems</p>
+<p align="center">Chemical Engineering, University of Toronto · Minor in Artificial Intelligence Engineering<br/>Machine learning for chemistry, autonomous experimentation, and process modeling & simulation</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vancityaziz/"><img src="https://img.shields.io/badge/LinkedIn-vancityaziz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
