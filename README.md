@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vancityaziz/"><img src="https://img.shields.io/badge/LinkedIn-vancityaziz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vancity.aziz@gmail.com"><img src="https://img.shields.io/badge/Email-vancity.aziz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:mo.aziz@mail.utoronto.ca"><img src="https://img.shields.io/badge/Email-mo.aziz%40mail.utoronto.ca-1E3765?style=for-the-badge" /></a>
   <img src="https://komarev.com/ghpvc/?username=vancityaziz&style=for-the-badge&color=blueviolet&label=Profile+Views" />
 </p>
 
@@ -29,8 +29,8 @@ I'm a Chemical Engineering student at the University of Toronto pursuing a minor
 | Organization | Role | Focus |
 |---|---|---|
 | [Occidental Petroleum (Oxy)](https://www.oxy.com/) · [Carbon Engineering](https://carbonengineering.com/) | Process Systems Engineer Co-op | Automation and modeling of direct air capture systems |
-| [Acceleration Consortium](https://acceleration.utoronto.ca/) | Undergrad Research Assistant | Self-driving lab for optimizing polymer films |
-| [Chemical Cognition Lab, UofT](https://chemcognition.org/) | Undergrad Research Assistant | Deep learning frameworks for predicting enzyme kinetics |
+| [Acceleration Consortium](https://acceleration.utoronto.ca/) | Undergraduate Research Assistant | Self-driving lab for optimizing polymer films |
+| [Chemical Cognition Lab, UofT](https://chemcognition.org/) | Undergraduate Research Assistant | Deep learning frameworks for predicting enzyme kinetics |
 
 ### Tech Stack
 
@@ -57,12 +57,4 @@ I'm a Chemical Engineering student at the University of Toronto pursuing a minor
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=vancityaziz&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vancityaziz&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vancityaziz&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
 </p>
